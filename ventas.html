@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Ventas</title>
+
+    <link rel="stylesheet" href="./css/ventas.css" />
+  </head>
+
+  <body>
+    <div class="contenedor">
+      <h1>Registro de Ventas</h1>
+
+      <div id="alertaStock"></div>
+
+      <form id="formVenta">
+        <select id="producto" required>
+          <option value="">Seleccionar producto</option>
+        </select>
+
+        <input type="number" id="cantidad" placeholder="Cantidad" required />
+
+        <input
+          type="number"
+          id="precio"
+          placeholder="Precio unitario"
+          readonly
+        />
+
+        <input type="number" id="total" placeholder="Total" readonly />
+
+        <input type="date" id="fecha" required />
+
+        <button type="submit">Registrar Venta</button>
+        <button class="volver" onclick="volver()">Volver</button>
+      </form>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Producto</th>
+            <th>Cantidad</th>
+            <th>Precio</th>
+            <th>Total</th>
+            <th>Fecha</th>
+            <th>Acciones</th>
+          </tr>
+        </thead>
+
+        <tbody id="tablaVentas"></tbody>
+      </table>
+    </div>
+
+    <script src="./js/ventas.js"></script>
+  </body>
+</html>

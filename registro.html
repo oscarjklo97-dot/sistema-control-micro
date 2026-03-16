@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Registro de Clientes y Proveedores</title>
+
+    <link rel="stylesheet" href="./css/registro.css" />
+  </head>
+
+  <body>
+    <div class="contenedor">
+      <h1>Registro de Clientes y Proveedores</h1>
+
+      <form id="formRegistro">
+        <select id="tipo" required>
+          <option value="">Tipo</option>
+          <option value="Cliente">Cliente</option>
+          <option value="Proveedor">Proveedor</option>
+        </select>
+
+        <input type="text" id="nombre" placeholder="Nombre" required />
+
+        <input type="text" id="telefono" placeholder="Teléfono" />
+
+        <input type="email" id="correo" placeholder="Correo" />
+
+        <input type="text" id="direccion" placeholder="Dirección" />
+
+        <textarea id="obs" placeholder="Observaciones"></textarea>
+
+        <button type="submit">Guardar</button>
+        <button class="volver" onclick="volver()">Volver</button>
+      </form>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Tipo</th>
+            <th>Nombre</th>
+            <th>Teléfono</th>
+            <th>Correo</th>
+            <th>Dirección</th>
+            <th>Observaciones</th>
+            <th>Acciones</th>
+          </tr>
+        </thead>
+
+        <tbody id="tabla"></tbody>
+      </table>
+    </div>
+
+    <script src="./js/registro.js"></script>
+  </body>
+</html>

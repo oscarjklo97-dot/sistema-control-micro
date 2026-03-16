@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Sistema Control Micro</title>
+    <link rel="stylesheet" href="./css/login.css" />
+  </head>
+  <body>
+    <div class="login-container" id="admin-container">
+      <h1>Login Administrador / Empleado</h1>
+      <form id="loginForm">
+        <label for="usuario">Usuario</label>
+        <input type="text" id="usuario" name="usuario" required />
+
+        <label for="password">Contraseña</label>
+        <input type="password" id="password" name="password" required />
+
+        <button type="submit">Ingresar</button>
+      </form>
+
+      <p class="credenciales">
+        Credenciales de ejemplo:<br />
+        - Administrador: <strong>usuario</strong>=admin,
+        <strong>pass</strong>=passAdmin<br />
+        - Empleado: <strong>usuario</strong>=empleado,
+        <strong>pass</strong>=passEmp
+      </p>
+
+      <div class="features">
+        <p>Esta aplicación contará con los siguientes módulos:</p>
+        <ul>
+          <li>
+            Registrar productos con información básica (nombre, código, precio y
+            stock).
+          </li>
+          <li>Registrar y consultar ventas diarias.</li>
+          <li>Alertas automáticas de stock bajo.</li>
+        </ul>
+      </div>
+    </div>
+    <script src="./js/login.js"></script>
+  </body>
+</html>

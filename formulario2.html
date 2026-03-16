@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Ventas - Empleado</title>
+    <link rel="stylesheet" href="./css/formulario2.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="top">
+        <h1>Registro de Ventas</h1>
+        <button class="volver" onclick="volverLogin()">Volver</button>
+      </div>
+
+      <form id="ventasForm">
+        <input
+          type="text"
+          id="producto"
+          placeholder="Nombre del producto"
+          required
+        />
+        <input
+          type="number"
+          id="precio"
+          placeholder="Precio unitario"
+          required
+        />
+        <input type="number" id="cantidad" placeholder="Cantidad" required />
+        <input type="date" id="fecha" required />
+        <textarea id="obs" placeholder="Observaciones"></textarea>
+        <button type="submit">Guardar Venta</button>
+      </form>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Producto</th>
+            <th>Precio Unitario</th>
+            <th>Cantidad</th>
+            <th>Precio Total</th>
+            <th>Fecha</th>
+            <th>Observaciones</th>
+          </tr>
+        </thead>
+        <tbody id="tablaVentas"></tbody>
+      </table>
+    </div>
+
+    <script src="./js/formulario2.js"></script>
+  </body>
+</html>
